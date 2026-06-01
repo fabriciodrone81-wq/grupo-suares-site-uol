@@ -1,0 +1,15 @@
+RewriteEngine On
+
+# URLs institucionais amigáveis
+RewriteRule ^sac/?$ sac.php [L,NC]
+RewriteRule ^politica-de-privacidade/?$ politica-de-privacidade.html [L,NC]
+RewriteRule ^termos-de-uso/?$ termos-de-uso.html [L,NC]
+
+# Páginas antigas
+RewriteRule ^contato/?$ /#contato [R=301,L,NE]
+RewriteRule ^suares-distribuidora/?$ /#empresa [R=301,L,NE]
+RewriteRule ^suares-quimica/limpeza-geral/?$ /#produtos [R=301,L,NE]
+RewriteRule ^suares-quimica/automotiva/?$ /#showcar [R=301,L,NE]
+RewriteRule ^suares-quimica/piscina/?$ /#nelly [R=301,L,NE]
+
+DirectoryIndex index.html index.php

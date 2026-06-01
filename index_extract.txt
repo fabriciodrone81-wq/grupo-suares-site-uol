@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suares Química | Soluções para limpeza, higiene e tratamento</title>
+  <meta name="description" content="Suares Química: linhas profissionais para limpeza, lavanderia, cozinha industrial, automotivo e piscinas. Consulte produtos e solicite orçamento.">
+  <meta name="theme-color" content="#071a36">
+  <link rel="canonical" href="https://suaresquimica.com.br/">
+  <meta property="og:title" content="Suares Química | Soluções profissionais">
+  <meta property="og:description" content="Produtos para empresas, distribuidores e revendedores, com atendimento comercial direto.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://suaresquimica.com.br/">
+  <meta property="og:image" content="https://suaresquimica.com.br/assets/img/web/page_01.webp">
+  <link rel="preload" as="image" href="assets/img/web/page_01.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <img src="assets/img/logo.png" alt="">
+    <span>Carregando Suares</span>
+  </div>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span>Atendimento comercial: 7:30 - 18:00</span>
+      <div class="utility-links">
+        <a href="tel:+551532029213">(15) 3202-9213</a>
+        <a href="https://wa.me/551532029213" target="_blank" rel="noopener">WhatsApp comercial</a>
+        <a href="assets/pdf/catalogo-completo-suares.pdf" target="_blank">Catálogo digital</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Suares Química - página inicial"><img src="assets/img/logo.png" alt="Suares Química"></a>
+      <button class="mobile-toggle" type="button" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Menu principal">
+        <div class="nav-group nav-has-mega">
+          <a href="#produtos">Produtos</a>
+          <div class="mega-menu" aria-label="Navegação de produtos">
+            <div>
+              <strong>Por aplicação</strong>
+              <button type="button" data-quick-filter="Limpeza geral">Limpeza geral</button>
+              <button type="button" data-quick-filter="Cozinha industrial">Cozinha industrial</button>
+              <button type="button" data-quick-filter="Lavanderia profissional">Lavanderia profissional</button>
+              <button type="button" data-quick-filter="Automotivo">Automotivo</button>
+              <button type="button" data-quick-filter="Piscinas">Piscinas</button>
+            </div>
+            <div>
+              <strong>Por linha</strong>
+              <button type="button" data-line-jump="ShowLar">ShowLar</button>
+              <button type="button" data-line-jump="ShowClean">ShowClean</button>
+              <button type="button" data-line-jump="ShowCook">ShowCook</button>
+              <button type="button" data-line-jump="ShowLav">ShowLav</button>
+              <button type="button" data-line-jump="ShowCar">ShowCar</button>
+              <button type="button" data-line-jump="Nelly Piscinas">Nelly Piscinas</button>
+            </div>
+          </div>
+        </div>
+        <a href="#empresa">A Suares</a>
+        <a href="#linhas">Linhas</a>
+        <a href="#profissional">Soluções profissionais</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="header-action" href="https://wa.me/551532029213?text=Ol%C3%A1%2C%20desejo%20solicitar%20um%20or%C3%A7amento%20comercial%20Suares." target="_blank" rel="noopener">Solicitar orçamento</a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero" aria-label="Destaques Suares">
+      <div class="hero-slider" data-hero-slider>
+        <article class="hero-slide is-active">
+          <div class="hero-slide-bg" style="--hero-image:url('assets/img/web/page_01.webp')"></div>
+          <div class="container hero-layout">
+            <div class="hero-content">
+              <span class="eyebrow">Suares Química • Indústria e distribuição</span>
+              <h1>Soluções profissionais para cada ambiente e operação.</h1>
+              <p>Linhas para limpeza, higiene, cozinhas industriais, lavanderias, cuidado automotivo e tratamento de piscinas.</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#produtos">Conheça os produtos</a>
+                <a class="button button-outline" href="https://wa.me/551532029213?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20comercial%20Suares." target="_blank" rel="noopener">Fale com a equipe</a>
+              </div>
+            </div>
+            <figure class="hero-art"><img src="assets/img/web/page_01.webp" alt="Catálogo de produtos Suares Química" fetchpriority="high" decoding="async"></figure>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <div class="hero-slide-bg" style="--hero-image:url('assets/img/web/page_05.webp')"></div>
+          <div class="container hero-layout">
+            <div class="hero-content">
+              <span class="eyebrow">Linha ShowCook</span>
+              <h2>Alto desempenho para cozinhas profissionais.</h2>
+              <p>Soluções para máquina de lavar louça, fornos, coifas, grelhas e processos que exigem eficiência.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-line-jump="ShowCook">Ver linha ShowCook</button>
+                <a class="button button-outline" href="#catalogo">Catálogo digital</a>
+              </div>
+            </div>
+            <figure class="hero-art"><img src="assets/img/web/page_05.webp" alt="Linha ShowCook para cozinha industrial" loading="lazy" decoding="async"></figure>
+          </div>
+        </article>
+        <article class="hero-slide">
+          <div class="hero-slide-bg" style="--hero-image:url('assets/img/web/page_08.webp')"></div>
+          <div class="container hero-layout">
+            <div class="hero-content">
+              <span class="eyebrow">Nelly Piscinas</span>
+              <h2>Tratamento e cuidado completo para piscinas.</h2>
+              <p>Produtos específicos para manutenção, correção e transparência da água em aplicações residenciais e comerciais.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-line-jump="Nelly Piscinas">Ver produtos</button>
+                <a class="button button-outline" href="#contato">Solicitar orçamento</a>
+              </div>
+            </div>
+            <figure class="hero-art"><img src="assets/img/web/page_08.webp" alt="Linha Nelly Piscinas" loading="lazy" decoding="async"></figure>
+          </div>
+        </article>
+      </div>
+      <div class="container hero-controls">
+        <div class="hero-dots" data-hero-dots></div>
+        <button type="button" data-hero-prev aria-label="Banner anterior">‹</button>
+        <button type="button" data-hero-next aria-label="Próximo banner">›</button>
+      </div>
+    </section>
+
+    <section class="finder" aria-label="Encontrar produtos por aplicação">
+      <div class="container">
+        <div class="section-title center reveal">
+          <span class="eyebrow dark">Encontre a solução ideal</span>
+          <h2>O produto certo para cada aplicação</h2>
+        </div>
+        <div class="finder-grid">
+          <button class="finder-card reveal" type="button" data-quick-filter="Limpeza geral"><img src="assets/img/products/limpador_perfumado_floral.jpg" alt=""><strong>Limpeza geral</strong><span>Lar e ambientes</span></button>
+          <button class="finder-card reveal" type="button" data-quick-filter="Cozinha industrial"><img src="assets/img/products/showcook_limpa_forno.jpg" alt=""><strong>Cozinha industrial</strong><span>ShowCook</span></button>
+          <button class="finder-card reveal" type="button" data-quick-filter="Lavanderia profissional"><img src="assets/img/products/showlav_amaciante_concentrado.jpg" alt=""><strong>Lavanderia</strong><span>ShowLav</span></button>
+          <button class="finder-card reveal" type="button" data-quick-filter="Automotivo"><img src="assets/img/products/showcar_detergente_automotivo.jpg" alt=""><strong>Automotivo</strong><span>ShowCar</span></button>
+          <button class="finder-card reveal" type="button" data-quick-filter="Piscinas"><img src="assets/img/products/nelly_clear.jpg" alt=""><strong>Piscinas</strong><span>Nelly Piscinas</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-story section" id="empresa">
+      <div class="container story-grid">
+        <div class="story-image reveal">
+          <img src="assets/img/web/page_02.webp" alt="Apresentação institucional Suares Química" loading="lazy" decoding="async">
+          <div class="story-seal"><strong>Portfólio</strong><span>para diferentes segmentos</span></div>
+        </div>
+        <div class="story-copy reveal">
+          <span class="eyebrow dark">A Suares Química</span>
+          <h2>Qualidade, clareza e atendimento para negócios que precisam de resultado.</h2>
+          <p>A Suares oferece soluções organizadas por aplicação e linha, facilitando a escolha de compradores profissionais, distribuidores e revendedores.</p>
+          <p>Do cuidado diário à operação especializada, o portfólio reúne produtos para limpeza, lavanderia, cozinha industrial, automotivo e piscinas.</p>
+          <a class="text-link" href="#linhas">Conheça nossas linhas <span>→</span></a>
+        </div>
+      </div>
+      <div class="container pillars reveal">
+        <article><span>01</span><strong>Linhas segmentadas</strong><p>Navegação clara por aplicação.</p></article>
+        <article><span>02</span><strong>Produtos profissionais</strong><p>Fichas rápidas para consulta.</p></article>
+        <article><span>03</span><strong>Catálogo digital</strong><p>Material comercial completo.</p></article>
+        <article><span>04</span><strong>Atendimento direto</strong><p>Orçamento via WhatsApp.</p></article>
+      </div>
+    </section>
+
+    <section class="lines section" id="linhas">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="eyebrow dark">Nossas linhas</span>
+          <h2>Uma família completa de soluções Suares</h2>
+          <p>Produtos apresentados por finalidade para facilitar sua consulta e solicitação comercial.</p>
+        </div>
+        <div class="lines-gallery">
+          <article class="line-showcase line-featured reveal" data-line-jump="ShowClean"><img src="assets/img/web/page_04.webp" alt="Linha ShowClean" loading="lazy"><div><span>Limpeza profissional</span><h3>ShowClean</h3><button type="button">Explorar produtos</button></div></article>
+          <article class="line-showcase reveal" data-line-jump="ShowLar"><img src="assets/img/web/page_03.webp" alt="Linha ShowLar" loading="lazy"><div><span>Cuidado diário</span><h3>ShowLar</h3><button type="button">Ver linha</button></div></article>
+          <article class="line-showcase reveal" data-line-jump="ShowCook"><img src="assets/img/web/page_05.webp" alt="Linha ShowCook" loading="lazy"><div><span>Cozinha industrial</span><h3>ShowCook</h3><button type="button">Ver linha</button></div></article>
+          <article class="line-showcase reveal" data-line-jump="ShowLav"><img src="assets/img/web/page_06.webp" alt="Linha ShowLav" loading="lazy"><div><span>Lavanderia profissional</span><h3>ShowLav</h3><button type="button">Ver linha</button></div></article>
+          <article class="line-showcase reveal" data-line-jump="ShowCar"><img src="assets/img/web/page_07.webp" alt="Linha ShowCar" loading="lazy"><div><span>Cuidado automotivo</span><h3>ShowCar</h3><button type="button">Ver linha</button></div></article>
+          <article class="line-showcase reveal" data-line-jump="Nelly Piscinas"><img src="assets/img/web/page_08.webp" alt="Linha Nelly Piscinas" loading="lazy"><div><span>Tratamento de água</span><h3>Nelly Piscinas</h3><button type="button">Ver linha</button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="professional" id="profissional">
+      <div class="container professional-grid">
+        <div class="professional-copy reveal">
+          <span class="eyebrow">Soluções profissionais</span>
+          <h2>Soluções de alto desempenho para o mercado profissional.</h2>
+          <p>Apoio comercial para indústrias, distribuidores, revendedores, estabelecimentos e operações que buscam produtos por aplicação.</p>
+          <a class="button button-white" href="https://wa.me/551532029213?text=Ol%C3%A1%2C%20quero%20conhecer%20as%20solu%C3%A7%C3%B5es%20profissionais%20da%20Suares." target="_blank" rel="noopener">Falar com comercial</a>
+        </div>
+        <div class="professional-cards">
+          <article class="reveal"><strong>Distribuição e revenda</strong><p>Portfólio organizado para apoiar a apresentação comercial.</p></article>
+          <article class="reveal"><strong>Cozinha e lavanderia</strong><p>Linhas dedicadas para rotinas profissionais.</p></article>
+          <article class="reveal"><strong>Automotivo e piscinas</strong><p>Soluções específicas para cada necessidade.</p></article>
+          <article class="reveal"><strong>Atendimento orientado</strong><p>Selecione o produto e envie a solicitação diretamente.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section" id="produtos">
+      <div class="container">
+        <div class="section-title center reveal products-heading">
+          <span class="eyebrow dark">Portfólio Suares</span>
+          <h2>Consulte nossos produtos</h2>
+          <p>Pesquise por nome, aplicação ou linha e abra cada ficha para solicitar orçamento.</p>
+        </div>
+        <div class="products-shell">
+          <aside class="filters-panel reveal">
+            <label class="search-field"><span>Pesquisar produto</span><input id="productSearch" type="search" placeholder="Ex.: detergente, algicida, forno..."></label>
+            <div class="filter-group"><strong>Linha</strong><div id="lineFilters" class="chip-group"></div></div>
+            <div class="filter-group"><strong>Uso</strong><div id="useFilters" class="chip-group"></div></div>
+            <button id="clearFilters" class="button button-primary full" type="button">Limpar filtros</button>
+          </aside>
+          <div class="products-main reveal">
+            <div class="products-toolbar"><div><span id="productCount" aria-live="polite">Carregando produtos...</span><small>Selecione para ver aplicações e solicitar orçamento.</small></div><select id="sortProducts" aria-label="Ordenar produtos"><option value="featured">Recomendados</option><option value="az">Nome A-Z</option><option value="line">Linha</option></select></div>
+            <div id="productGrid" class="product-grid" aria-live="polite"></div>
+            <button id="showMoreProducts" class="button button-secondary products-more" type="button" hidden>Mostrar mais produtos</button>
+            <noscript><p class="empty-state">Ative o JavaScript para visualizar as fichas ou consulte o catálogo digital.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalogo">
+      <div class="container catalog-grid">
+        <div class="catalog-art reveal">
+          <img src="assets/img/web/page_01.webp" alt="Catálogo Suares Química" loading="lazy" decoding="async">
+          <img src="assets/img/web/page_05.webp" alt="Catálogo linha ShowCook" loading="lazy" decoding="async">
+        </div>
+        <div class="catalog-copy reveal">
+          <span class="eyebrow dark">Apresentação comercial</span>
+          <h2>Catálogo digital completo</h2>
+          <p>Conheça visualmente as linhas, aplicações e produtos em um material preparado para compradores, revendedores e empresas.</p>
+          <ul><li>Seis linhas organizadas por segmento</li><li>Apresentação visual de produtos</li><li>Apoio para atendimento comercial</li></ul>
+          <div class="catalog-actions"><a class="button button-primary" href="assets/pdf/catalogo-completo-suares.pdf" target="_blank">Ver catálogo</a><a class="button button-secondary" href="assets/pdf/catalogo-completo-suares.pdf" download>Baixar PDF</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="container contact-panel reveal">
+        <div>
+          <span class="eyebrow">Contato comercial</span>
+          <h2>Encontre a solução certa para o seu negócio.</h2>
+          <p>Fale diretamente com a equipe Suares para consultar produtos, linhas e condições comerciais.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-white" href="https://wa.me/551532029213?text=Ol%C3%A1%2C%20preciso%20de%20um%20or%C3%A7amento%20Suares." target="_blank" rel="noopener">WhatsApp: (15) 3202-9213</a>
+          <a class="button button-outline" href="tel:+551532029213">Ligar agora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><img src="assets/img/logo.png" alt="Suares Química"><p>Soluções em limpeza, higiene, cozinha industrial, lavanderia, automotivo e tratamento de piscinas.</p></div>
+      <div><strong>Produtos</strong><a href="#produtos">Consultar produtos</a><a href="#linhas">Linhas</a><a href="#catalogo">Catálogo digital</a></div>
+      <div><strong>A Suares</strong><a href="#empresa">Quem somos</a><a href="#profissional">Soluções profissionais</a><a href="#contato">Contato</a></div>
+      <div><strong>Atendimento</strong><a href="tel:+551532029213">(15) 3202-9213</a><a href="https://wa.me/551532029213" target="_blank" rel="noopener">WhatsApp comercial</a><span>Seg. a sex.: 7:30 - 18:00</span></div>
+    </div>
+    <div class="footer-bottom"><div class="container">Suares Química © Site institucional e comercial</div></div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/551532029213?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20os%20produtos%20Suares." target="_blank" rel="noopener" aria-label="Falar com a Suares pelo WhatsApp"><span></span>WhatsApp</a>
+
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="Fechar">×</button>
+      <div class="modal-hero">
+        <div class="modal-product-photo" id="modalMock"></div>
+        <div><span class="modal-line" id="modalLine"></span><h2 id="modalTitle"></h2><p id="modalDesc"></p><div class="modal-tags" id="modalTags"></div></div>
+      </div>
+      <section class="modal-video" id="modalVideo"></section>
+      <div class="modal-grid">
+        <section><h3>Aplicações</h3><ul id="modalApplications"></ul></section>
+        <section><h3>Benefícios</h3><ul id="modalBenefits"></ul></section>
+        <section><h3>Ficha técnica resumida</h3><dl id="modalSpecs"></dl></section>
+      </div>
+      <div class="modal-actions"><a id="modalWhats" class="button button-primary" href="#" target="_blank" rel="noopener">Solicitar orçamento deste produto</a><a class="button button-secondary" href="assets/pdf/catalogo-completo-suares.pdf" target="_blank">Catálogo completo</a></div>
+    </article>
+  </div>
+  <script defer src="data/products.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
